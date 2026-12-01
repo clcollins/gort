@@ -25,7 +25,7 @@ jobs:
       - name: Install Podman and QEMU for multi-arch builds
         run: |
           sudo apt-get update
-          sudo apt-get install -y podman qemu-user-static
+          sudo apt-get install -y podman qemu-user-binfmt
 
       - name: Set build metadata
         id: meta
